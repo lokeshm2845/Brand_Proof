@@ -6,8 +6,8 @@
 
 ## Development Team
 
-- **[Parth Bhoi](https://github.com/parthbhoi1476)** — Team Leader & Co-developer
-- **[Lokesh Magare](https://github.com/lokeshm2845)** — Co-developer
+- **[Parth Bhoi](https://github.com/parthbhoi1476)**
+- **[Lokesh Magare](https://github.com/lokeshm2845)**
 
 BrandProof is a brand-governance platform. Before a post, email, document or ad creative goes live, it is checked
 against the organisation's own **Brand Kit**: rules, approved terms, verified facts, colours and logos. Every issue
