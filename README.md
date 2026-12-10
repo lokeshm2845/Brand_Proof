@@ -1,6 +1,13 @@
 # BrandProof — catch it before the world does
 
-**Team VictoryVerse · CodeNova India 2026 · Problem statement by Inkloom AI**
+**Team VERTEX VICTORS · CodeNova India 2026 · Problem statement by Inkloom AI**
+
+🏆 **2nd Rank Winners — CodeNova India 2026**
+
+## Development Team
+
+- **[Parth Bhoi](https://github.com/parthbhoi1476)** — Team Leader & Co-developer
+- **[Lokesh Magare](https://github.com/lokeshm2845)** — Co-developer
 
 BrandProof is a brand-governance platform. Before a post, email, document or ad creative goes live, it is checked
 against the organisation's own **Brand Kit**: rules, approved terms, verified facts, colours and logos. Every issue
